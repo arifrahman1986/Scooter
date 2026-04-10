@@ -1,0 +1,15 @@
+@media (min-width:0) and (max-width: 575.98px) { 
+.menu{
+    background-color:red;
+
+}
+
+
+
+ }
+ .nav-link{
+    display: flex;
+    gap: 10px;
+    background-color: aqua;
+    margin-left: 30px;
+ }

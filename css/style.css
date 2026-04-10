@@ -1,0 +1,491 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box; 
+}
+img{
+    width:100%;
+    max-width: 100%;
+    vertical-align: middle;
+
+}
+
+
+
+.sign{
+display: flex;
+gap:25px;
+align-items: center;
+
+}
+.menu{
+    background-color: #EAE8F3;
+    height: 100px;
+    display:flex ;
+    align-items: center;
+    
+    margin-top: -30px;
+    
+    
+
+}
+ 
+
+.signUp{
+     font-family: "Ubuntu", sans-serif;
+     font-size: 14px;
+     color: #FFFFFF;
+     font-weight: 500;
+     padding: 16px 26px;
+     background-color: #42454A;
+     color:#FFFFFF;
+}
+.signUp:hover{
+    background-color: #fff;
+    color:#42454A;
+}
+.menu ul {
+
+    gap:77px;
+    padding-top: 42px;
+    padding-bottom: 42px;
+}
+
+:root {
+  --primary-color: #c8dc71;
+  --gradient-color: linear-gradient(180deg, #d2ff00 0%, #00d2ff 100%);
+}
+
+
+
+
+
+.line{
+  
+  width:200px;
+  height:20px solid red;
+}
+.contain h1, h2 {
+ 
+  /* padding-top: 85px; */
+  margin-left: 1px;
+}
+.contain h2{
+  padding-top: 80px;
+}
+
+/* Custom */
+
+.contain h1 {
+  color: #dbd56e;
+  background: -webkit-linear-gradient(25deg, #eee, #333);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-size: 90px;
+  font-weight: 600;
+  color:#42454A;
+   font-family: "Ubuntu", sans-serif;
+  overflow: hidden;
+  white-space: nowrap;
+  border-right: 2px solid;
+  animation: type 1.5s steps(90) 1.5s 1 normal both, cursor 1s step-end infinite;
+  position: relative;
+}
+.contain h2{
+font-size: 90px;
+font-weight: 300;
+font-family: "Ubuntu", sans-serif;
+color:#42454A;
+
+}
+@keyframes type {
+  from {
+    width: 0;
+  }
+
+  to {
+    width: 570px;
+  }
+}
+
+@keyframes cursor {
+  50% {
+    border-color: transparent;
+  }
+}
+.ban{
+  position: relative;
+  
+}
+.banner{
+  width:50%;
+}
+
+.banner img{
+    position:absolute;
+    top: 32px;
+    width:45%;
+    right:0;
+}
+.simple{
+     width: 300px; 
+  
+    margin-left: -550px;
+    text-align: justify;
+
+}
+.arroicon{
+  width:75px;
+  height: 55px;
+}
+.now img{
+  width: 80px;
+  height:80px;
+  margin-left: 50px;
+}
+
+/* .now{
+  display: flex;
+  gap:50px;
+} */
+.arrocircle{
+
+  display:flex;
+  
+  gap:50px;
+  margin-left: 20px;
+}
+.now  {
+  
+  border-left-color: #7986cb; /* A contrasting color for the spinning part */
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  animation: spin 4s linear infinite; /* Apply the animation */
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+.count{
+  display: flex;
+  justify-content: space-around;
+  margin-top: 209px;
+  
+}
+.all{
+
+  box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px; 
+  padding: 28px 41px;
+}
+.all p{
+  margin-top: 18px;
+}
+/* product */
+
+
+.product h2,p{
+
+text-align: center;
+
+}
+.information{
+
+  margin-top: 127px;
+}
+.product p{
+
+  margin-top: 34px;
+}
+.product h2{
+  font-weight: 700;
+}
+
+.icon img{
+width: 49px;
+height:49px;
+
+
+
+}
+.icon{
+  margin-top: 100px;
+}
+.column{
+display: flex;
+flex-direction: column;
+gap:34px;
+margin-left: 50px;
+
+}
+.column p{
+  display: inline-block;
+}
+
+.motor h2,p{
+  text-align: center;
+}
+.efficiency{
+  margin-top: 143px;
+}
+.motor h2{
+  font-weight: 700;
+}
+
+
+.multiple{
+  margin-top: 200px;
+}
+.access h2{
+  text-align: center;
+  font-weight: 700;
+}
+.icon h3{
+
+  margin-left: 50px;
+  font-weight: 700;
+}
+.shopping{
+  margin-top: 100px;
+
+}
+h4{
+  text-align: center;
+  padding-top: 74px;
+}
+
+/* gallery part start */
+
+.gallery{
+  margin-top: 127px;
+}
+.gallery h2{
+  text-align: center;
+}
+.button{
+padding: 29px 175px;
+margin-top: 27px;
+width:470px;
+
+}
+.built img{
+  margin-top: 112px;
+}
+.btimg img{
+  margin-top: 202px;
+}
+.button1{
+  margin-top: 64px;
+}
+
+/* color start */
+
+.color{
+  text-align: center;
+}
+.colors{
+  margin-top: 192px;
+}
+.four{
+  width: 246px;
+  height: 264px;
+  border: none;
+}
+.mySlide{
+  position: relative;
+  width: 1200px;
+ 
+  
+}
+.slide{
+  position: absolute;
+  top:700px;
+  right:-105px;
+  
+  
+  
+  
+ 
+}
+.slick-track{
+  width:1185px;
+  display: flex;
+  
+  justify-content: space-around;
+
+}
+.testimonial{
+  margin-top: 424px;
+}
+.text h2{
+  text-align: center;
+  margin-bottom: 90px;
+}
+.threeCard{
+  /* box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px; */
+  width:360px;
+  height: 266px;
+  box-shadow: rgba(17, 12, 46, 0.15) 0px 48px 100px 0px;
+}
+
+.name{
+  display:flex;
+  gap:5px;
+  justify-content: center;
+  
+}
+.name img{
+width:48px;
+height: 48px;
+
+}
+.testi{
+display: flex;
+justify-content: center;
+}
+.tar{
+  margin-bottom: 12px;
+}
+.cardSlider{
+  display: flex;
+  justify-content: space-between;
+}
+.mybutton{
+  width: 50px;
+  height: 50px;
+  background-color: #333;
+  color:#fff;
+  border-radius: 50%;
+  border:none;
+  position: absolute;
+  top:300px;
+  left:480px;
+
+}
+.myarro{
+  position: absolute;
+  top: 300px;
+  left:560px;
+}
+/* subscribe start */
+
+.subscribe{
+  margin-top: 221px;
+  width: 416px;
+}
+
+.subscribe h2{
+  text-align: center;
+}
+.email{
+
+  display: flex;
+  justify-content: center;
+  gap:20px;
+  margin-top: 50px;
+}
+ .getbutton{
+  
+  background-color: #333;
+  borde: none;
+  color: white;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+
+  cursor: pointer;
+  
+ 
+  
+  
+}
+input{
+  background-color: #F5F5F5;
+  padding: 15px 32px;
+  font-size:16px ;
+ 
+}
+.subscribe p{
+  font-size: 12px;
+}
+
+/* footer start */
+
+
+.footimg{
+  width:530px;
+  position: absolute;
+  left:-12px;
+  top:-70px;
+  
+  
+}
+.footer{
+  margin-top: 100px;
+  
+ 
+ 
+  
+}
+ .footrow{
+  background-color: #333;
+  height: 450px;
+
+ }
+ .footposition{
+  position: relative;
+ }
+ a{
+  text-decoration: none;
+  display: block;
+  text-align: center;
+margin-top: 28px;
+color: #FBFBFB;
+
+ }
+ .about p{
+  margin-top: 99px;
+  color:#FBFBFB;
+  font-weight: 700;
+  
+ }
+ .resource p{
+
+  margin-top: 99px;
+  color:#FBFBFB;
+  font-weight: 700;
+ }
+ .legal p{
+  margin-top: 99px;
+  color:#FBFBFB;
+  font-weight: 700;
+ }
+ .icons{
+  margin-top: 20px;
+  color:#FAFAFC;
+  margin-left: 20px;
+  width:32px;
+  height: 32px;
+ }
+ .copy{
+color:#FBFBFB;
+display: flex;
+justify-content: center;
+margin-top: 90px;
+
+ }
+ .end{
+  width:32px;
+  height: 32px;
+  border-radius: 50%;
+ transition: all linear 0.4s;
+ }
+ .end:hover{
+/* background-color: #7986cb; */
+ font-size: 40px;
+ }
+ 
